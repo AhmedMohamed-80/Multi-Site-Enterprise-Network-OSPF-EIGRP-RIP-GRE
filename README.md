@@ -3,7 +3,7 @@
 Two sites (Cairo and Alexandria) connected through a simulated ISP using a
 GRE tunnel, with multiple routing protocols and a summarized design. Built in GNS3.
 
-Screenshot From 2026-12-08 16-16-12.png
+[Screenshot From 2026-12-08 16-16-12.png](https://github.com/AhmedMohamed-80/Multi-Site-Enterprise-Network-OSPF-EIGRP-RIP-GRE/blob/d49d63bfb33a7b547ce07fd00eeb2767edb95fd3/Screenshot%20From%202026-12-08%2016-16-12.png)
 
 ## What's implemented
 - OSPF multi-area: Area 0, 15, 25, 30 (Total Stub), 35 (NSSA), 45 (Total Stub)
